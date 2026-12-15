@@ -34,7 +34,7 @@
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": "24.24.0"
+      "version": "26.15.0"
     },
     "packageManager": {
       "name": "pnpm",
