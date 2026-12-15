@@ -11,7 +11,6 @@
     "format": "prettier --write \"src/**/*.{astro,tsx}\"",
     "check": "prettier --check \"src/**/*.{astro,tsx}\" && astro check"
   },
-  "packageManager": "pnpm@12.29.0+sha512.deae9ae2928a517c74b622f46829a861265c024d8a26f0900d551a894f026951b8c3a8bfa09cccda152d354adae29fdea33667f67ad6b19c079450a5239a2871",
   "dependencies": {
     "@astrojs/check": "0.9.12",
     "@astrojs/react": "7.1.9",
@@ -31,5 +30,15 @@
     "sharp": "^0.35.0",
     "tailwindcss": "4.3.5",
     "typescript": "6.0.3"
+  },
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "24.24.0"
+    },
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.29.0+sha512.deae9ae2928a517c74b622f46829a861265c024d8a26f0900d551a894f026951b8c3a8bfa09cccda152d354adae29fdea33667f67ad6b19c079450a5239a2871"
+    }
   }
 }
