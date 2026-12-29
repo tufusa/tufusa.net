@@ -15,7 +15,7 @@ jobs:
           persist-credentials: false
       - name: Verify actions lockfile
         uses: github/gh-actions-lock@verify/v0.5.1
-      - uses: jdx/mise-action@v5.7.0
+      - uses: jdx/mise-action@v5.7.1
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
       - name: Code check
